@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>About</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js"></script>
+
+  </head>
+
+  <body>
+    
+    <video autoplay muted loop id="wobblylines" style="filter: brightness(1.8) contrast(0.4)">
+      <source src = "media/gears_bg.mov" >
+    </video>
+
+
+    <h1>GD<span class="red">UC</span></h1>
+    
+    <div class="title">
+        <img src="media/Logo.png" width="220">
+        <h2>Game Development <br> at <span class="red">University</span> of <span class="red">Copenhagen</span> </h2>
+    </div>
+    
+    <div class="wrapper">
+        <h3><span class="blue">Welcome to the brand new club GDUC centered around developing games!</span> </h3>
+    </div>
+
+    <div class="information">
+      <h3> <span class="red">What is </span> GD<span class="red">UC?</span></h3>
+      <p>Game Development at University of Copenhagen is a club for anyone with a passion for video games; whether you're interested in creating them or simply love playing! No prior experience in game development is required.
+        Each month, we will share a prompt for casual monthly game jams, where you can challenge yourself and collaborate with others to create fun and innovative games. We also plan to make a bigger, more official game jam event in the future. There'll also be video game competitions and monthly socials where you can showcase your game and meet likeminded people.
+      </p>
+      <p>
+        Joining the club is non-committal. As a student you're most likely busy, so while we'd of course love for you to actively participate, you can show up to as much or as little as you want. As a member, you'll gain access to all our events, but there's no pressure to take part in everything.
+      </p>
+      <p>
+        The club is open to all students from any field, be it computer science, art, music or something else, and while we operate primarily in English to accommodate non-Danish speakers, feel free to use Danish for casual communication. Our events, announcements, and details will be shared in English to accommodate everyone.
+      </p>
+    </div>
+
+    <div class="slideshow">
+      <div class="slide">
+        <img src="media/planning.png">
+      </div>
+      <div class="slide">
+        <img src="media/calendar.png">
+      </div>
+
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      
+    </div>
+    
+    <div class="information">
+      <h3>Interest piqued?</h3>
+      <p>To join the club, you simply have to join our discord server and pick whatever roles suit you! You'll then be able to chat with other members and partake in events. Also, make sure to follow us on our other socials:</p>
+      <div class="socials">
+        <button>
+          <a href="https://discord.gg/HrchNWzV">Discord</a>
+        </button>
+        <button>
+          <a href="https://www.instagram.com/gamedevuc/"> Instagram </a>
+        </button>
+        <button>Facebook</button>
+      </div>
+      
+    </div>
+
+    <div class="information">
+      <h3>Contact us</h3>
+      <p>Any further questions? Write us a mail at: GDUC@outlook.dk</p>
+    </div>
+
+    <div class="mailbox">
+      <form>
+        <div class="smallbox">
+          <input type="text" name="name" id="name" placeholder="Full name" required>
+        </div>
+        <div class="smallbox">
+          <input type="text" name="email" id="email" placeholder="Email" required>
+        </div>
+        <div class="bigbox">
+          <textarea type="text" name="message" id="message" placeholder="Your message..." required></textarea>
+        </div>
+        <button class="send-mail-btn" type="button" onclick="sendEmail()">
+          Send email
+        </button>
+        
+      </form>
+      
+
+    </div>
+    
+
+
+  </body>
+</html>
